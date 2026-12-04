@@ -1,35 +1,35 @@
 {
- "fetched_at": "2026-12-01T02:57:09+00:00",
+ "fetched_at": "2026-12-04T21:06:18+00:00",
  "source": "mindicador.cl",
  "source_url": "https://mindicador.cl",
  "indicators": [
   {
    "code": "uf",
    "name": "Unidad de fomento (UF)",
-   "value": 41439.89,
+   "value": 41467.45,
    "unit": "Pesos",
-   "date": "2026-11-30"
+   "date": "2026-12-04"
   },
   {
    "code": "dolar",
    "name": "Dólar observado",
-   "value": 1033.62,
+   "value": 1026.1,
    "unit": "Pesos",
-   "date": "2026-11-30"
+   "date": "2026-12-04"
   },
   {
    "code": "euro",
    "name": "Euro",
-   "value": 1130.63,
+   "value": 1109.66,
    "unit": "Pesos",
-   "date": "2026-11-30"
+   "date": "2026-12-04"
   },
   {
    "code": "utm",
    "name": "Unidad Tributaria Mensual (UTM)",
-   "value": 72440,
+   "value": 72802,
    "unit": "Pesos",
-   "date": "2026-11-01"
+   "date": "2026-12-01"
   },
   {
    "code": "ipc",
@@ -41,16 +41,16 @@
   {
    "code": "imacec",
    "name": "Imacec",
-   "value": 0.2,
+   "value": -1.7,
    "unit": "Porcentaje",
-   "date": "2026-09-01"
+   "date": "2026-10-01"
   },
   {
    "code": "tpm",
    "name": "Tasa Política Monetaria (TPM)",
    "value": 4.5,
    "unit": "Porcentaje",
-   "date": "2026-11-30"
+   "date": "2026-12-04"
   }
  ]
 }
