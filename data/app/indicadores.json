@@ -1,28 +1,28 @@
 {
- "fetched_at": "2026-12-10T03:29:20+00:00",
+ "fetched_at": "2026-12-11T06:04:15+00:00",
  "source": "mindicador.cl",
  "source_url": "https://mindicador.cl",
  "indicators": [
   {
    "code": "uf",
    "name": "Unidad de fomento (UF)",
-   "value": 41501.94,
+   "value": 41517.96,
    "unit": "Pesos",
-   "date": "2026-12-09"
+   "date": "2026-12-11"
   },
   {
    "code": "dolar",
    "name": "Dólar observado",
-   "value": 1028.39,
+   "value": 1029.09,
    "unit": "Pesos",
-   "date": "2026-12-09"
+   "date": "2026-12-11"
   },
   {
    "code": "euro",
    "name": "Euro",
-   "value": 1117.69,
+   "value": 1110.85,
    "unit": "Pesos",
-   "date": "2026-12-09"
+   "date": "2026-12-11"
   },
   {
    "code": "utm",
@@ -50,7 +50,7 @@
    "name": "Tasa Política Monetaria (TPM)",
    "value": 4.5,
    "unit": "Porcentaje",
-   "date": "2026-12-09"
+   "date": "2026-12-11"
   }
  ]
 }
