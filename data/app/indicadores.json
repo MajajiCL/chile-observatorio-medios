@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-24T19:07:24+00:00",
+ "fetched_at": "2026-12-25T18:55:26+00:00",
  "source": "mindicador.cl",
  "source_url": "https://mindicador.cl",
  "indicators": [
   {
    "code": "uf",
    "name": "Unidad de fomento (UF)",
-   "value": 41622.24,
+   "value": 41630.28,
    "unit": "Pesos",
-   "date": "2026-12-24"
+   "date": "2026-12-25"
   },
   {
    "code": "dolar",
