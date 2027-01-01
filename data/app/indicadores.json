@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-31T20:04:57+00:00",
+ "fetched_at": "2027-01-01T20:18:22+00:00",
  "source": "mindicador.cl",
  "source_url": "https://mindicador.cl",
  "indicators": [
   {
    "code": "uf",
    "name": "Unidad de fomento (UF)",
-   "value": 41678.5,
+   "value": 41686.55,
    "unit": "Pesos",
-   "date": "2026-12-31"
+   "date": "2027-01-01"
   },
   {
    "code": "dolar",
@@ -27,9 +27,9 @@
   {
    "code": "utm",
    "name": "Unidad Tributaria Mensual (UTM)",
-   "value": 72802,
+   "value": 73239,
    "unit": "Pesos",
-   "date": "2026-12-01"
+   "date": "2027-01-01"
   },
   {
    "code": "ipc",
